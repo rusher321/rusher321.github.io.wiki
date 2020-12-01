@@ -3,5 +3,17 @@
 
 
 ***
-1. https://www.zhihu.com/question/275526940/answer/380841428 
-2. https://www.zhihu.com/question/20296556
+
+**关于如何学习R**
+> 1. https://www.zhihu.com/question/275526940/answer/380841428 
+> 2. https://www.zhihu.com/question/20296556
+
+***
+
+**CheatSheet**
+
+* [Base R cheatsheet](http://github.com/rstudio/cheatsheets/raw/master/base-r.pdf)
+* [RStudio IDE cheatsheet](https://github.com/rstudio/cheatsheets/raw/master/rstudio-ide.pdf)
+* [Regular Expressions cheatsheet](https://www.rstudio.com/wp-content/uploads/2016/09/RegExCheatsheet.pdf)
+* [Work with Strings cheatsheet](https://github.com/rstudio/cheatsheets/raw/master/strings.pdf)
+* [data.table cheatsheet](https://github.com/rstudio/cheatsheets/raw/master/datatable.pdf)
