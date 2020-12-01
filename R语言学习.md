@@ -17,3 +17,9 @@
 * [Regular Expressions cheatsheet](https://www.rstudio.com/wp-content/uploads/2016/09/RegExCheatsheet.pdf)
 * [Work with Strings cheatsheet](https://github.com/rstudio/cheatsheets/raw/master/strings.pdf)
 * [data.table cheatsheet](https://github.com/rstudio/cheatsheets/raw/master/datatable.pdf)
+
+*** 
+
+**R学习资源**
+
+> 1. [谢神的R语言忍者秘籍](https://bookdown.org/yihui/r-ninja/) 
