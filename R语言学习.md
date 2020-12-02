@@ -28,11 +28,11 @@
 >     * [ggplot2电子树](https://github.com/hadley/ggplot2-book/tree/master/ggplot2-review)
 
 进阶
-> 1. <<复杂数据统计基于R>> # 实战的的进阶版本
+> 1. [<<复杂数据统计基于R>>](https://book.douban.com/subject/20172461/) # 实战的的进阶版本
 > 2. <<R语言数据操作>> # 待看
-> 3. <<高级R语言编程指南>> # 待看
+> 3. [<<高级R语言编程指南>>](http://adv-r.had.co.nz/) # 待看
 
-R相关生信包
+宏基因组相关的R包
 
 > 1. [宏基因相关分析包合辑](https://github.com/microsud/Tools-Microbiome-Analysis) # 竟然也收录我写R包
 > 2. Phyloseq [Import, share, and analyze microbiome census data using R](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0061217)
