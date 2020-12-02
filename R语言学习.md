@@ -22,10 +22,10 @@
 
 > 1. [一个2小时的入门教程](https://www.pluralsight.com/courses/programming-with-r)
 > 2. <<R语言实战>> # R和统计结合一起学习，工具书
-     * [实战代码](https://github.com/fanqi/data-mining-r-in-action)
+>     * [实战代码](https://github.com/fanqi/data-mining-r-in-action)
 > 3. [Apply 函数族](http://blog.fens.me/r-apply/) # 15年的锁哥说掌握了apply就是入门R的标志
 > 4. <<ggplot2:数据分析与图形艺术>>  # 工具书
-     * [ggplot2电子树](https://github.com/hadley/ggplot2-book/tree/master/ggplot2-review)
+>     * [ggplot2电子树](https://github.com/hadley/ggplot2-book/tree/master/ggplot2-review)
 
 进阶
 > 1. <<复杂数据统计基于R>> # 实战的的进阶版本
