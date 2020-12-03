@@ -9,3 +9,7 @@
 ***
 
 ### Python 学习资料 
+
+入门
+
+> 1. [Python for data analysis](https://github.com/wesm/pydata-book)
