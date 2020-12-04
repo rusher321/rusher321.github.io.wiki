@@ -26,7 +26,8 @@
 > 3. [Apply 函数族](http://blog.fens.me/r-apply/) # 15年的锁哥说掌握了apply就是入门R的标志
 > 4. <<ggplot2:数据分析与图形艺术>>  # 工具书
 >     * [ggplot2电子版](https://github.com/hadley/ggplot2-book/tree/master/ggplot2-review)
-> 5. [<<Cookbook for R>>](https://openbiox.github.io/Cookbook-for-R-Chinese/index.html) # 适合入门学习
+> 5. [Cookbook for R](https://openbiox.github.io/Cookbook-for-R-Chinese/index.html) # 适合入门学习
+> 6. [Swirl:交互式学习R包](https://swirlstats.com/students.html)
 
 进阶
 > 1. [<<复杂数据统计基于R>>](https://book.douban.com/subject/20172461/) # 实战的的进阶版本
