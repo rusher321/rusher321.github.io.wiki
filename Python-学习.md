@@ -19,7 +19,7 @@ Cheat_sheet
 
 
 进阶
-
+> 1. [Scikit-learn](https://wizardforcel.gitbooks.io/sklearn-cookbook/content/)
 
 深度学习方法
 
