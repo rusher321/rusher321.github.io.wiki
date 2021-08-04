@@ -2,6 +2,7 @@
 
 > [落园](http://www.loyhome.com)
 
+> [The Elements of Statistical Learning](https://web.stanford.edu/~hastie/ElemStatLearn/printings/ESLII_print12_toc.pdf)
 
 ***
 记录~ 
@@ -12,3 +13,5 @@
   独善，或者说自我优化，是一个相对容易的任务。兼济，或者说剥离自我利益的层面去思考社会问题，则颇具挑战，却也有意思的多。  
 --[<落园>](http://www.loyhome.com/%e5%a4%a9%e8%b5%8b%ef%bc%8c%e5%8a%aa%e5%8a%9b%e5%92%8c%e8%bf%90%e6%b0%94/)
 
+***
+学习
