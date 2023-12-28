@@ -28,6 +28,7 @@
 >     * [ggplot2电子版](https://github.com/hadley/ggplot2-book/tree/master/ggplot2-review)
 > 5. [Cookbook for R](https://openbiox.github.io/Cookbook-for-R-Chinese/index.html) # 适合入门学习
 > 6. [Swirl:交互式学习R包](https://swirlstats.com/students.html)
+> 7. [北大的R课程](https://www.math.pku.edu.cn/teachers/lidf/docs/Rbook/html/_Rbook/rmarkdown.html#rmd-interact)
 
 进阶
 > 1. [<<复杂数据统计基于R>>](https://book.douban.com/subject/20172461/) # 实战的的进阶版本
